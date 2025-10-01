@@ -1,0 +1,83 @@
+.app {
+    width: 350px;
+    height: 450px;
+    margin: 10px auto;
+    background-color: rgb(194, 208, 208);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.search-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+}
+
+#search {
+    border-radius: 5px;
+    border-color: white;
+    width: 270px;
+    height: 40px;
+    box-shadow: 2px 2px 5px 0px rgba(0, 0, 0, 0.5);
+    margin-top: 20px;
+    padding: 0;
+    font-size: medium;
+}
+
+#autocomplete {
+    margin: 0;
+    padding: 0;
+    width: 270px;
+    font-size: medium;
+}
+
+.autocomplete-item {
+    list-style-type: none;
+    border: 1px solid gray;
+    background-color: white;
+    color: black;
+    height: 30px;
+    box-shadow: 2px 2px 5px 0px rgba(0, 0, 0, 0.5);
+}
+
+.autocomplete-item:hover {
+    background-color: rgb(230, 230, 230);
+    cursor: pointer;
+}
+
+#repos {
+    display: flex;
+    flex-direction: column;
+    
+    gap: 5px;
+    margin:0 auto 30px auto;
+    width: 250px;
+}
+
+.repo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(203, 225, 201);
+    padding: 5px 10px;
+    height: 50px;
+}
+
+.info-list {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.delete-btn {
+    border-radius: 50%;
+    border-color: rgb(230, 81, 81);
+    color: rgb(230, 81, 81);
+}
+
+.delete-btn:hover {
+    cursor: pointer;
+    background-color: rgb(240, 227, 227);
+}
